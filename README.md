@@ -1,4 +1,4 @@
-## Este es el repositorio del proyecto de Creación de Materiales docentes "Historia de la Educación en Energías Renovables" (UAL) 👋
+## Este es el repositorio del proyecto de Creación de Materiales docentes "Historia de la Educación en Energías Renovables" (UAL) 
 
 <!--
 **HistoriaEducacionRenovables/HistoriaEducacionRenovables** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
